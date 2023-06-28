@@ -18,27 +18,23 @@ Make sure you have Perl installed on your system and install the required module
 
 1.  Clone the KISSmo Perl Pastebin repository from GitHub:
 
-shellCopy code
 
 `$ git clone https://github.com/hedho/KISSmoPerl.git` 
 
 2.  Change to the project directory:
 
-shellCopy code
 
 `$ cd KISSmoPerl` 
 
 3.  Install the required Perl modules:
 
-arduinoCopy code
-
 `$ cpan Mojolicious DBI File::Slurp` 
 
 4.  Create an SQLite database file named `pastes.db`:
 
-shellCopy code
-
 `$ touch pastes.db` 
+
+`$ mkdir pastes` 
 
 ### Configuration
 
@@ -49,8 +45,6 @@ The configuration for KISSmo Perl Pastebin is handled through the Perl script it
 ### Running the Service
 
 To start the KISSmo Perl Pastebin service, run the following command:
-
-shellCopy code
 
 `$ ./pastebin.pl daemon` 
 
